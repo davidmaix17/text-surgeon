@@ -25,5 +25,4 @@ if text:
     if col3.button("Remove Special Chars"):
         st.write("### Result:")
         clean_text = "".join(c for c in text if c.isalnum() or c.isspace())
-        st.code(clean_text) Text Surgeon: Fast Online Text Tools!
-        
+        st.code(clean_text)
